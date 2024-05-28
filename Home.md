@@ -1,1 +1,3 @@
-Welcome to the wordpress-nginx-docker-compose wiki!
+Welcome!
+
+Here you will find instructions and help to set things up!
